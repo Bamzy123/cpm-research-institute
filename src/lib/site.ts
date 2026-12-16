@@ -8,7 +8,7 @@ export const SITE = {
   street: "7, Grand-mart Hub, Opposite Omololu Hospital, Akobo Ojuirin",
   address:
     "7, Grand-mart Hub, Opposite Omololu Hospital, Akobo Ojuirin, Ibadan, Oyo State, Nigeria",
-  email: "info@cpm-institute.org",
+  email: "dg@cpmintlresearchinstitute.org",
   phone: "+234 803 377 0933",
 } as const;
 

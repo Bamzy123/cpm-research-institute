@@ -796,7 +796,7 @@ function AboutPage() {
                     <Mail className="h-4.5 w-4.5 shrink-0 text-primary" />
                     <div>
                       <p className="font-medium text-foreground">Email</p>
-                      <p className="mt-1">info@cpm-institute.org</p>
+                      <p className="mt-1">dg@cpmintlresearchinstitute.org</p>
                     </div>
                   </div>
                   <div className="flex gap-3">
